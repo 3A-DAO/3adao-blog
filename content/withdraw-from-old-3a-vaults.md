@@ -7,8 +7,8 @@ author: 3A DAO
 tags: lending, euro3, how-to
 ---
 
-3A DAO phased out its lending protocol and the EURO3 stablecoin in 2024 ([what changed](/blog/what-changed-at-3a-dao)).
-The web app is gone, but the contracts are not: on 17 November 2026 the vault contracts on Linea and Polygon were still
+In 2024 3A DAO announced it would retire EURO3 and the 3A lending protocol ([what changed](/blog/what-changed-at-3a-dao)).
+The web app is gone, but the contracts are not: on 17 November 2026 both VaultFactory contracts (Linea, Polygon) were still
 deployed, and DefiLlama still counted about $6,100 of collateral in them (about $5,800 on Linea, $400 on Polygon).
 
 If some of that is yours, you can take it back yourself with a block explorer and your wallet. No app is needed.
@@ -32,7 +32,7 @@ If some of that is yours, you can take it back yourself with a block explorer an
 | VaultFactory | [`0x65c6FD9B3a2A892096881e28f07c732ed128893E`](https://lineascan.build/address/0x65c6FD9B3a2A892096881e28f07c732ed128893E) | [`0x4760847023fa0833221ae76E01Db1E483A5D20e0`](https://polygonscan.com/address/0x4760847023fa0833221ae76E01Db1E483A5D20e0) |
 | EURO3 token | [`0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9`](https://lineascan.build/address/0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9) | [`0xA0e4c84693266a9d3BBef2f394B33712c76599Ab`](https://polygonscan.com/address/0xA0e4c84693266a9d3BBef2f394B33712c76599Ab) |
 
-Explorers: [Lineascan](https://lineascan.build/) for Linea, [Polygonscan](https://polygonscan.com/) for Polygon.
+Every step below is done in a block explorer: [Lineascan](https://lineascan.build/) for Linea, [Polygonscan](https://polygonscan.com/) for Polygon.
 
 ## 1. Find your vault
 
@@ -89,8 +89,8 @@ Method: claims standard, evidence-score/1, checked 17 November 2026.
    "Stable Coin - EURO3".
 3. Both VaultFactory contracts were still deployed on 17 November 2026, and again on 8 December 2026. Source:
    `eth_getCode` on each address returned contract code. Each address links to its block explorer page above.
-   - On 8 December 2026 the Linea VaultFactory had 18,632 bytes (about 18.6 KB) of contract code (`eth_getCode` via rpc.linea.build).
-   - On 8 December 2026 the Polygon VaultFactory had 18,516 bytes (about 18.5 KB) of contract code (`eth_getCode` via polygon-bor-rpc.publicnode.com).
+   - On 8 December 2026 the Linea VaultFactory had 18,632 bytes (about 18.6 KB) of contract code at Linea block 32,846,568 (`eth_getCode` via rpc.linea.build; SHA-256 of the code 288e79d5ccc6c9c5f429725460846fdc34bee6487979c799054158fdad915aa1).
+   - On 8 December 2026 the Polygon VaultFactory had 18,516 bytes (about 18.5 KB) of contract code at Polygon block 98,707,023 (`eth_getCode` via polygon-bor-rpc.publicnode.com; SHA-256 of the code a6e5fec035015b39103a4cfa8cd7801fe9c4a9d008ec3c220d3786adb5025228).
 4. DefiLlama counted about $6,100 in the protocol on 17 November 2026: $5,771 on Linea and $373 on Polygon. Source:
    DefiLlama API, protocol "3a-dao", currentChainTvls.
 5. The steps (getVaultsByOwner, debt, collaterals, collateral, approve, repay, removeCollateral,
