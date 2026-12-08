@@ -9,21 +9,21 @@ tags: announcement, euro3, lending
 
 3A DAO ran a lending protocol and a euro stablecoin, EURO3, on Polygon and Linea.
 
-On 30 September 2024 we announced that we would phase out EURO3 and the lending protocol on Linea and Polygon.
+In an announcement dated 30 September 2024, 3A DAO said it would wind down both EURO3 and its lending protocol, on Polygon as well as Linea.
 
-The reason we gave: the 3A lending protocol and EURO3 had not reached the desired levels of adoption and utilization.
+The reason it gave: neither the protocol nor EURO3 had reached the level of adoption and utilization 3A DAO wanted.
 
 ## What the announcement set out
 
-The announcement planned three stages. In its own words:
+The announcement planned three stages:
 
-- **Announced for 1 October 2024:** no new EURO3 loans will be possible.
-- **Announced for 1 October 2024:** no new collateral assets will be accepted.
-- **Announced for 1 October 2024:** A3A Stability Pool rewards will stop.
-- **Announced for 14 October 2024:** all vaults will be open for redemptions.
-- **Announced for 30 November 2024:** all remaining vaults will be closed.
-- **Announced for 30 November 2024:** EURO3 liquidity controlled by 3A DAO will be pulled out of exchanges.
-- **Announced for 30 November 2024:** the 3A lending web app will be discontinued.
+- From 1 October 2024, the plan said, nobody could open a new EURO3 loan.
+- From 1 October 2024, the plan said, vaults would no longer accept new collateral.
+- From 1 October 2024, the plan said, rewards from the A3A Stability Pool would end.
+- From 14 October 2024, the plan said, any vault could be redeemed against.
+- On 30 November 2024, the plan said, every vault still open would be shut.
+- On 30 November 2024, the plan said, 3A DAO would withdraw the EURO3 liquidity it controlled from exchanges.
+- On 30 November 2024, the plan said, the lending web app would be shut down.
 
 These are the announced dates, not a record of what happened on each of them. Its full text is on this blog:
 [Archive: Phasing out EURO3 lending (30 September 2024)](/blog/phasing-out-euro3-lending-2024), copied unchanged from
@@ -59,15 +59,15 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
    to phase out EURO3 and the lending protocol on Linea and Polygon".
 2. **The phase-out was announced on 30 September 2024.** Proven. The announcement's publication time in 3A DAO's
    Medium feed (https://medium.com/feed/@3aDAO) is Mon, 30 Sep 2024 18:04:46 GMT.
-3. **The reason given: they had not reached the desired levels of adoption and utilization.** Proven. Announcement: "the 3A lending protocol and the native EURO3
+3. **The reason given was too little adoption and utilization.** Proven. Announcement: "the 3A lending protocol and the native EURO3
    stablecoin haven't reached the desired levels of adoption and utilization".
-4. **Announced for 1 October 2024: no new EURO3 loans, no new collateral, Stability Pool rewards stop.** Proven.
+4. **The plan for 1 October 2024: no further borrowing, no further collateral, Stability Pool rewards ending.** Proven.
    Announcement: "On October 1, 2024 / No new EURO3 loans will be possible / No new collateral assets will be accepted
    / A3A Stability Pool rewards will stop".
-5. **Announced for 14 October 2024: all vaults open for redemption.** Proven. Announcement: "On October 14, 2024 / All
+5. **The plan for 14 October 2024: redemptions possible against every vault.** Proven. Announcement: "On October 14, 2024 / All
    vaults will be open for redemptions".
-6. **Announced for 30 November 2024: remaining vaults closed, 3A DAO's EURO3 liquidity pulled from exchanges, web app
-   discontinued.** Proven. Announcement: "On November 30, 2024 / All remaining vaults will be closed / EURO3 liquidity
+6. **The plan for 30 November 2024: shut the vaults still open, withdraw 3A DAO's EURO3 liquidity from exchanges, shut
+   the web app.** Proven. Announcement: "On November 30, 2024 / All remaining vaults will be closed / EURO3 liquidity
    controlled by 3A DAO will be pulled out of exchanges / 3A lending web app will be discontinued".
 7. **The lending web app at app.3adao.org no longer loads.** Proven. https://app.3adao.org/ answered HTTP 404 on
    2026-11-05 at 09:58 UTC and again on 2026-12-08. It is the app address the archived quick-start page links to
