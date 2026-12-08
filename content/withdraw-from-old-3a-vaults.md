@@ -52,6 +52,8 @@ If `debt()` is 0, skip to step 4.
 
 ## 3. Repay the debt
 
+If you have EURO3 to cover the debt, repay it in two transactions:
+
 1. Open the EURO3 token contract, **Write Contract**, connect your wallet, and call `approve` with the VaultFactory
    address and the amount you will repay.
 2. Back on the VaultFactory, **Write Contract**, call `repay` with your vault address and the debt amount.
@@ -86,8 +88,9 @@ Method: claims standard, evidence-score/1, checked 17 November 2026.
    `0xA0e4c84693266a9d3BBef2f394B33712c76599Ab` (Polygon). Source: 3A-DAO/3a-borrowing-protocol, README.md, section
    "Stable Coin - EURO3".
 3. Both VaultFactory contracts were still deployed on 17 November 2026, and again on 8 December 2026. Source:
-   `eth_getCode` on each address returned contract code (about 18.6 KB on Linea, via rpc.linea.build; about 18.5 KB on
-   Polygon, via polygon-bor-rpc.publicnode.com). Each address links to its block explorer page above.
+   `eth_getCode` on each address returned contract code. Each address links to its block explorer page above.
+   - On 8 December 2026 the Linea VaultFactory had 18,632 bytes (about 18.6 KB) of contract code (`eth_getCode` via rpc.linea.build).
+   - On 8 December 2026 the Polygon VaultFactory had 18,516 bytes (about 18.5 KB) of contract code (`eth_getCode` via polygon-bor-rpc.publicnode.com).
 4. DefiLlama counted about $6,100 in the protocol on 17 November 2026: $5,771 on Linea and $373 on Polygon. Source:
    DefiLlama API, protocol "3a-dao", currentChainTvls.
 5. The steps (getVaultsByOwner, debt, collaterals, collateral, approve, repay, removeCollateral,
