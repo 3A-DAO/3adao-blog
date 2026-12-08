@@ -7,17 +7,23 @@ author: 3A DAO
 tags: announcement, euro3, lending
 ---
 
-3A DAO ran a lending protocol and a euro stablecoin, EURO3, on Polygon and Linea. On 30 September 2024 we announced
-that both would be phased out, because they had not reached the adoption and use we needed.
+3A DAO ran a lending protocol and a euro stablecoin, EURO3, on Polygon and Linea.
+
+On 30 September 2024 we announced that we would phase out EURO3 and the lending protocol on Linea and Polygon.
+
+The reason we gave: the 3A lending protocol and EURO3 had not reached the desired levels of adoption and utilization.
 
 ## What the announcement set out
 
-The announcement planned three stages:
+The announcement planned three stages. In its own words:
 
-- **1 October 2024:** no new EURO3 loans, no new collateral, and the end of A3A Stability Pool rewards.
-- **14 October 2024:** all vaults to open for redemption.
-- **30 November 2024:** all remaining vaults to be closed, the EURO3 liquidity controlled by 3A DAO to be pulled out
-  of exchanges, and the lending web app to be discontinued.
+- **Announced for 1 October 2024:** no new EURO3 loans will be possible.
+- **Announced for 1 October 2024:** no new collateral assets will be accepted.
+- **Announced for 1 October 2024:** A3A Stability Pool rewards will stop.
+- **Announced for 14 October 2024:** all vaults will be open for redemptions.
+- **Announced for 30 November 2024:** all remaining vaults will be closed.
+- **Announced for 30 November 2024:** EURO3 liquidity controlled by 3A DAO will be pulled out of exchanges.
+- **Announced for 30 November 2024:** the 3A lending web app will be discontinued.
 
 These are the announced dates, not a record of what happened on each of them. Its full text is on this blog:
 [Archive: Phasing out EURO3 lending (30 September 2024)](/blog/phasing-out-euro3-lending-2024), copied unchanged from
@@ -53,7 +59,7 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
    to phase out EURO3 and the lending protocol on Linea and Polygon".
 2. **The phase-out was announced on 30 September 2024.** Proven. The announcement's publication time in 3A DAO's
    Medium feed (https://medium.com/feed/@3aDAO) is Mon, 30 Sep 2024 18:04:46 GMT.
-3. **The reason was adoption and use.** Proven. Announcement: "the 3A lending protocol and the native EURO3
+3. **The reason given: they had not reached the desired levels of adoption and utilization.** Proven. Announcement: "the 3A lending protocol and the native EURO3
    stablecoin haven't reached the desired levels of adoption and utilization".
 4. **Announced for 1 October 2024: no new EURO3 loans, no new collateral, Stability Pool rewards stop.** Proven.
    Announcement: "On October 1, 2024 / No new EURO3 loans will be possible / No new collateral assets will be accepted
