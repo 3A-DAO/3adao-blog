@@ -22,8 +22,8 @@ If some of that is yours, you can take it back yourself with a block explorer an
 - **If your vault still has debt, you need EURO3 to repay it.** On 17 November 2026 DEX Screener listed no EURO3 pool
   on Linea or Polygon, so buying EURO3 may not be possible. If you are in that position, ask in the 3A DAO Telegram
   group, t.me/aaadao.
-- Steps 1 and 2 only read the contracts (**Read Contract**): they need no wallet signature and cost nothing. Steps 3
-  to 5 (**Write Contract**) are transactions from your own wallet, and each costs gas.
+- Steps 1 and 2 only read the contracts (**Read Contract**): they need no wallet signature and cost nothing.
+- Steps 3 to 5 (**Write Contract**, with your wallet connected) are transactions from your own wallet, and each costs gas.
 
 ## The addresses
 
@@ -60,7 +60,7 @@ If you have EURO3 to cover the debt, repay it in two transactions:
 
 ## 4. Withdraw your collateral
 
-On the VaultFactory, **Write Contract**:
+On the VaultFactory, **Write Contract**, connect your wallet, then:
 
 - For an ERC-20 token, call `removeCollateral` with your vault address, the collateral token address, the amount and
   your wallet address.
@@ -69,7 +69,7 @@ On the VaultFactory, **Write Contract**:
 
 ## 5. Close the vault (optional)
 
-With no debt and no collateral left, call `closeVault` with your vault address on the VaultFactory.
+With no debt and no collateral left, on the VaultFactory, **Write Contract**, connect your wallet, and call `closeVault` with your vault address.
 
 The full guide, including how redemptions with EURO3 work, is
 [KEY_WORKFLOWS.md](https://github.com/3A-DAO/3a-borrowing-protocol/blob/main/KEY_WORKFLOWS.md) in the protocol's
@@ -97,8 +97,9 @@ Method: claims standard, evidence-score/1, checked 17 November 2026.
    removeCollateralNative, closeVault) are the protocol's own. Source: KEY_WORKFLOWS.md, "For Borrowers".
 6. DEX Screener listed no EURO3 pair on Linea or Polygon on 17 November 2026. Source: DEX Screener API, tokens
    endpoint for both EURO3 addresses, 0 pairs each.
-7. Steps 1 and 2 are reads, steps 3 to 5 are transactions. Source: this page: steps 1 and 2 use **Read Contract**,
-   steps 3 to 5 use **Write Contract**.
+7. Steps 1 and 2 are reads, steps 3 to 5 are transactions. Source: this page.
+   - Steps 1 and 2 use **Read Contract** and ask for no wallet connection.
+   - Steps 3, 4 and 5 each use **Write Contract** and each tells you to connect your wallet.
 8. Polygon's native token is POL, formerly MATIC: since 4 September 2024 every transaction on Polygon PoS uses POL as
    its gas token. Source: Polygon, "MATIC to POL migration is now live",
    https://polygon.technology/blog/matic-to-pol-migration-is-now-live-everything-you-need-to-know.
