@@ -2,7 +2,7 @@
 title: What changed at 3A DAO
 description: In 2024 3A DAO announced the phase-out of its lending protocol and the EURO3 stablecoin. What was announced, and what you can check today.
 date: 2026-11-05
-updated: 2026-12-08
+updated: 2026-12-09
 author: 3A DAO
 tags: announcement, euro3, lending
 ---
@@ -21,7 +21,7 @@ The announcement planned three stages:
 - From 1 October 2024, the plan said, vaults would no longer accept new collateral.
 - From 1 October 2024, the plan said, rewards from the A3A Stability Pool would end.
 - From 14 October 2024, the plan said, any vault could be redeemed against.
-- On 30 November 2024, the plan said, every vault still open would be shut.
+- On 30 November 2024, the plan said, every vault still open would be shut. That part did not happen: see below.
 - On 30 November 2024, the plan said, 3A DAO would withdraw the EURO3 liquidity it controlled from exchanges.
 - On 30 November 2024, the plan said, the lending web app would be shut down.
 
@@ -31,15 +31,16 @@ the [original on Medium](https://medium.com/@3aDAO/phasing-out-euro3-lending-f58
 
 ## What you can check today
 
-- The lending web app at app.3adao.org no longer loads: it answered "404 Not Found" when we checked on 5 November and
-  again on 8 December 2026.
+- The lending web app at app.3adao.org is offline. The Internet Archive's latest capture of that address, made on
+  28 December 2025, got a 404 (not found) answer: see its
+  [capture list](https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode).
 - The vault contracts were not removed. They are still deployed on Linea and Polygon, and some still hold collateral.
   If some of it is yours: [How to withdraw collateral from the old 3A lending vaults](/blog/withdraw-from-old-3a-vaults).
 
 ## If you find an old post or page
 
 Our earlier blog on Medium and the old protocol documentation describe the lending protocol as it was. They are kept
-as history: the lending app they point to is gone.
+as history: the lending app they point to is offline (see above).
 
 The old documentation now lives at [docs.3adao.org/3a-protocol](https://docs.3adao.org/3a-protocol), and every page
 there carries an "Archived" notice. If a page or a post gives you a lending app link or a EURO3 contract address, do
@@ -54,8 +55,6 @@ is a signed record anyone can verify.
 - The plan to withdraw 3A DAO's EURO3 liquidity from exchanges on 30 November 2024: [record](https://onedroid.ai/evidence/r/9b0fc3244d7eab759c9fa4f100c1475b869d49c1e975fbd115910f2d5b36e072).
 - The plan to shut every vault still open on 30 November 2024: [quote check](https://onedroid.ai/evidence/r/0a3df503ab10c00c20679f3ddec3c8d4b495f892d4fb0a6437c3cb48fc4e214a). A model judge read the source as only partly supporting this wording.
 - The vault contracts are still deployed on Linea and Polygon, and some still hold collateral: [Linea](https://onedroid.ai/evidence/r/ebe82706afa07e03379eb8df0d12a7e8e2fc57fbd71b4a35fdddc6802dc756e2), [Polygon](https://onedroid.ai/evidence/r/535be7e6c1ef8dfb51881f61bbd9bb00698616b215b783cbacc89685864f3abd), [collateral](https://onedroid.ai/evidence/r/26574d1f325c9954782c7eff1b05a1bd5133777f90d4affa29b65992e1ffc254).
-
-The app.3adao.org check could not be read by the audit (another host), so it has no record yet.
 
 ## For AI agents: every claim in this post
 
@@ -81,8 +80,9 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
 6. **The plan for 30 November 2024: shut the vaults still open, withdraw 3A DAO's EURO3 liquidity from exchanges, shut
    the web app.** Proven. Announcement: "On November 30, 2024 / All remaining vaults will be closed / EURO3 liquidity
    controlled by 3A DAO will be pulled out of exchanges / 3A lending web app will be discontinued".
-7. **The lending web app at app.3adao.org no longer loads.** Proven. https://app.3adao.org/ answered HTTP 404 on
-   2026-11-05 at 09:58 UTC and again on 2026-12-08. It is the app address the archived quick-start page links to
+7. **The lending web app at app.3adao.org is offline.** Proven. The Internet Archive's capture list for app.3adao.org
+   (https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode) shows status 404 for
+   its capture of 2025-12-28. It is the app address the archived quick-start page links to
    (https://docs.3adao.org/3a-protocol/welcome-to-3a/quick-start).
 8. **Our earlier Medium blog describes the lending protocol as it was.** Proven. The Medium feed lists posts such as
    "3A Lending Protocol Launching on Linea: All you need to know" and "Phasing out EURO3 lending".

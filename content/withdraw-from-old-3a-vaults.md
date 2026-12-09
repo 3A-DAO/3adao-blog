@@ -1,14 +1,14 @@
 ---
 title: How to withdraw collateral from the old 3A lending vaults
-description: The 3A lending app is gone, but the vault contracts still run on Linea and Polygon. How to find your vault, repay any EURO3 debt if you can get EURO3, and take your collateral back with a block explorer.
+description: The 3A lending app is offline, but the vault contracts still run on Linea and Polygon. Step by step, in a block explorer: find your vault, repay any EURO3 debt if you can get EURO3, then withdraw it with removeCollateral (removeCollateralNative for ETH or POL).
 date: 2026-11-17
-updated: 2026-12-08
+updated: 2026-12-09
 author: 3A DAO
 tags: lending, euro3, how-to
 ---
 
 In 2024 3A DAO announced it would retire EURO3 and the 3A lending protocol ([what changed](/blog/what-changed-at-3a-dao)).
-The web app is gone, but the contracts are not: on 17 November 2026 both VaultFactory contracts (Linea, Polygon) were still
+The web app is offline ([what changed](/blog/what-changed-at-3a-dao) shows how to check), but the contracts are not: on 17 November 2026 both VaultFactory contracts (Linea, Polygon) were still
 deployed, and DefiLlama still counted about $6,100 of collateral in them (about $5,800 on Linea, $400 on Polygon).
 
 If some of that is yours, you can take it back yourself with a block explorer and your wallet. No app is needed.
@@ -80,7 +80,7 @@ repository.
 On 9 December 2026 a public claims audit (OneDroid Indie) checked these claims against their evidence. Each link is a
 signed record anyone can verify.
 
-- The lending app is gone, but the vault contracts still run on Linea and Polygon: [record](https://onedroid.ai/evidence/r/3116306c5fff34daba5f722111d5fee29f5480001a6d87d7fc2fb7c048c3d482), and the same claim on the blog index: [record](https://onedroid.ai/evidence/r/d6e3f0646247f14acf0238e3479403a091942601afa5dbbd0740930068b8ea0a).
+- The vault contracts still run on Linea and Polygon (checked with earlier wording, "the lending app is gone, but…"): [record](https://onedroid.ai/evidence/r/3116306c5fff34daba5f722111d5fee29f5480001a6d87d7fc2fb7c048c3d482), and the same claim on the blog index: [record](https://onedroid.ai/evidence/r/d6e3f0646247f14acf0238e3479403a091942601afa5dbbd0740930068b8ea0a).
 - How to find your vault: [record](https://onedroid.ai/evidence/r/a710d8b014a3bf6ec55670ac35f41d8c706ff8958d66c3d3b67a281ebe90f815).
 - How to repay EURO3 debt: [record](https://onedroid.ai/evidence/r/22e48073eaf64644e324710b78d149fa736ad59643e57ccebf9aebaaa4b720df).
 
