@@ -35,5 +35,4 @@ Optima Financial's [llms.txt](https://optima.financial/llms.txt) names the OPS t
   source for each.
 - Since 9 December 2026, the claims are also checked by a claims audit (OneDroid Indie).
 - A post the audit has already checked links the audit's signed records under the heading "Checked against its evidence", and each line there names the claim its record covers.
-- When we find a mistake we fix the post and change its "Updated" date. The blog's
-  [public repository](https://github.com/3A-DAO/3adao-blog/commits/main) keeps every earlier version.
+- When we find a mistake we fix the post and change its "Updated" date.
