@@ -1,6 +1,6 @@
 ---
 title: "Archive: Phasing out EURO3 lending (30 September 2024)"
-description: 3A DAO's announcement of 30 September 2024 that it would phase out the lending protocol and EURO3 on Linea and Polygon, republished unchanged, with notes on what is true today.
+description: 3A DAO's announcement of 30 September 2024 that it would phase out the lending protocol and EURO3 on Linea and Polygon.
 date: 2026-12-08
 updated: 2026-12-09
 author: 3A DAO
