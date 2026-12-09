@@ -17,6 +17,19 @@ notes on what has changed since.
 - **Figures are readings, not forecasts.** A balance, total or price in a post is what a named source showed on the
   date given next to it.
 
+## Our other sites
+
+The same rules cover 3A DAO's two other sites:
+
+- [swap.3adao.org](https://swap.3adao.org/) is a tool for swapping OPS strategy tokens. It describes what each token
+  tracks and how a swap works. It does not tell you whether to buy, sell or hold any of them.
+- [docs.3adao.org](https://docs.3adao.org/) is reference documentation, including the archived pages of the old
+  lending protocol.
+
+The OPS tokens are issued by Optima Financial. Optima's own factsheets carry the same kind of notice, for example the
+"Important Notice" on page 2 of the
+[OPLAI factsheet](https://optima.financial/api/chart-service/api/factsheets/OPLAI).
+
 ## How the claims are checked
 
 - Each of our other posts ends with a section, "For AI agents", that lists every claim the post makes and the source
