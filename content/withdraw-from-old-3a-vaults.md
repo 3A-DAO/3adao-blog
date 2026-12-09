@@ -1,6 +1,6 @@
 ---
 title: How to withdraw collateral from the old 3A lending vaults
-description: The vault contracts still run on Linea and Polygon. If your vault carries no debt, or its debt is one you are able to pay off, you can take all your collateral back from a block explorer, using your own wallet, without the old lending app. Step by step, in a block explorer: find your vault, repay any EURO3 debt if you can get EURO3, then withdraw your collateral. An ERC-20 token comes out with removeCollateral. ETH or POL comes out with removeCollateralNative.
+description: The vault contracts still run on Linea and Polygon. Each VaultFactory still has the functions a vault owner needs. vaultsByOwner finds a vault, repay pays down its EURO3 debt, removeCollateral sends an ERC-20 collateral token to an address you choose, and removeCollateralNative unwraps the chain's wrapped native token and sends the coin. A vault with debt can release collateral only down to a health factor of 1. This guide goes through each call step by step.
 date: 2026-11-17
 updated: 2026-12-09
 author: 3A DAO
@@ -123,6 +123,7 @@ Method: claims standard, evidence-score/1. First checked 17 November 2026, updat
    - Vault.removeCollateral refuses a withdrawal that would leave the health factor below 1 (`require(_healthFactor >= DECIMAL_PRECISION, 'health-factor-below-1')`, Vault.sol line 246, same link as above).
    - The native-token path uses each VaultFactory's nativeWrapped() token. On 9 December 2026 it returned 0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f at Linea block 32,856,525 (data 0x8abca673), which Sourcify names WETH9: https://sourcify.dev/server/v2/contract/59144/0xe5D7C2a44FfDDf6b295A15c148167daaAf5Cf34f?fields=compilation Request and response: [chain readings](/blog/withdraw-guide-chain-readings).
    - On Polygon it returned 0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270 at Polygon block 98,760,463, which Sourcify names WMATIC: https://sourcify.dev/server/v2/contract/137/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270?fields=compilation Request and response: [chain readings](/blog/withdraw-guide-chain-readings).
+   - removeCollateralNative and removeCollateral refuse a token the factory no longer supports (`collateral-not-supported`, VaultFactory.sol lines 223 and 279). On 9 December 2026 each factory's isCollateralSupported() still returned true for its wrapped native token: WETH9 at Linea block 32,856,525, WMATIC at Polygon block 98,760,463 (data 0xfa6bd2ee). Request and response: [chain readings](/blog/withdraw-guide-chain-readings), readings 7 and 8.
 6. On 9 December 2026 DEX Screener's API returned no pair for either EURO3 address (`{"schemaVersion":"1.0.0","pairs":null}`). Source: https://api.dexscreener.com/latest/dex/tokens/0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9,0xA0e4c84693266a9d3BBef2f394B33712c76599Ab
 7. Steps 1 and 2 are reads, steps 3 to 5 are transactions. Source: this page.
    - Steps 1 and 2 use **Read Contract** and ask for no wallet connection.
@@ -132,4 +133,4 @@ Method: claims standard, evidence-score/1. First checked 17 November 2026, updat
    https://polygon.technology/blog/matic-to-pol-migration-is-now-live-everything-you-need-to-know.
 
 Corrected on 8 December 2026: this page said every step costs gas, and called Polygon's native token MATIC.
-Corrected on 9 December 2026: step 1 named a function the contract does not have, and this page did not say that a vault with debt limits how much you can withdraw. Its summary line now carries that condition too.
+Corrected on 9 December 2026: step 1 named a function the contract does not have, and this page did not say that a vault with debt limits how much you can withdraw. Its summary line now says what each contract function does, that condition included.

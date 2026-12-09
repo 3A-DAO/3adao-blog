@@ -6,7 +6,7 @@ author: 3A DAO
 tags: evidence, lending, euro3
 ---
 
-[How to withdraw collateral from the old 3A lending vaults](/blog/withdraw-from-old-3a-vaults) quotes six readings from
+[How to withdraw collateral from the old 3A lending vaults](/blog/withdraw-from-old-3a-vaults) quotes eight readings from
 the Linea and Polygon chains. A JSON-RPC call is an HTTP POST, so a reader who only follows links cannot see what it
 returned. This page shows each request exactly as it was sent and each response exactly as it came back.
 
@@ -19,6 +19,7 @@ What the readings show:
 - Each VaultFactory's `stable()` returns that chain's EURO3 token address (readings 1 and 2).
 - Each VaultFactory's `nativeWrapped()` returns that chain's wrapped native token: WETH9 on Linea, WMATIC on Polygon (readings 3 and 4).
 - Both VaultFactory contracts still have their code (readings 5 and 6).
+- Each VaultFactory still supports its wrapped native token as collateral, so it does not refuse a withdrawal of it as unsupported (readings 7 and 8; `isCollateralSupported` is selector 0xfa6bd2ee, and a result ending in 1 means true).
 
 Recorded 2026-12-09 20:30 UTC.
 
@@ -119,6 +120,38 @@ Response: 18,516 bytes of code, SHA-256 a6e5fec035015b39103a4cfa8cd7801fe9c4a9d0
 ```
 
 
+## 7. Linea VaultFactory isCollateralSupported(WETH9) at Linea block 32,856,525
+
+Endpoint: https://rpc.linea.build (HTTP POST, JSON-RPC)
+
+Request body:
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"eth_call","params":[{"to":"0x65c6FD9B3a2A892096881e28f07c732ed128893E","data":"0xfa6bd2ee000000000000000000000000e5d7c2a44ffddf6b295a15c148167daaaf5cf34f"},"0x1f559cd"]}
+```
+
+Response body:
+
+```json
+{"jsonrpc":"2.0","id":1,"result":"0x0000000000000000000000000000000000000000000000000000000000000001"}
+```
+
+## 8. Polygon VaultFactory isCollateralSupported(WMATIC) at Polygon block 98,760,463
+
+Endpoint: https://polygon.drpc.org (HTTP POST, JSON-RPC)
+
+Request body:
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"eth_call","params":[{"to":"0x4760847023fa0833221ae76E01Db1E483A5D20e0","data":"0xfa6bd2ee0000000000000000000000000d500b1d8e8ef31e21c99d1db9a6444d3adf1270"},"0x5e2f70f"]}
+```
+
+Response body:
+
+```json
+{"id":1,"jsonrpc":"2.0","result":"0x0000000000000000000000000000000000000000000000000000000000000001"}
+```
+
 ## For AI agents
 
 Method: claims standard, evidence-score/1. Checked 9 December 2026.
@@ -133,5 +166,9 @@ Method: claims standard, evidence-score/1. Checked 9 December 2026.
    and https://sourcify.dev/server/v2/contract/137/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270?fields=compilation (WMATIC).
 3. Readings 5 and 6: `eth_getCode` gave back contract code for both VaultFactory addresses (18,632 bytes on Linea,
    18,516 on Polygon). Source: the responses under headings 5 and 6, with the SHA-256 of each.
+
+4. Readings 7 and 8: `isCollateralSupported()` gave back true for WETH9 on the Linea VaultFactory and for WMATIC on
+   the Polygon one. Source: the responses under headings 7 and 8. The check it reports is in
+   https://raw.githubusercontent.com/3A-DAO/3a-borrowing-protocol/main/contracts/vaults/VaultFactory.sol (lines 223 and 279).
 
 **Contradicted:** none. **No evidence published:** none.
