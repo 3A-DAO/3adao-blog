@@ -11,7 +11,7 @@ notes on what has changed since.
 
 ## What we will not do
 
-- **No recommendations.** Our rule for every post: it must not tell you to buy, sell or hold any token or asset, or say what a price will do. Each page's footer states this for that page.
+- **No recommendations.** We will not publish a post that tells you to buy, sell or hold any token or asset, or that says what a price will do. Each page's footer repeats this for that page.
 - **Your situation is not known to us.** A guide shows how a contract works. Whether to use it is your decision, and
   for a decision about your money, ask an adviser who knows your circumstances.
 - **Figures are readings, not forecasts.** A balance, total or price in a post is what a named source showed on the
@@ -22,13 +22,11 @@ notes on what has changed since.
 The same rules cover 3A DAO's two other sites:
 
 - [swap.3adao.org](https://swap.3adao.org/) is a tool for swapping OPS strategy tokens. It describes what each token
-  tracks and how a swap works. It does not tell you whether to buy, sell or hold any of them.
+  tracks and how a swap works, and the page itself states that none of its content is investment advice.
 - [docs.3adao.org](https://docs.3adao.org/) is reference documentation, including the archived pages of the old
   lending protocol.
 
 The OPS tokens are issued by Optima Financial: its [llms.txt](https://optima.financial/llms.txt) names the issuer as Optima Financial UG (haftungsbeschränkt), Berlin.
-Optima's own factsheets carry the same kind of notice, for example the "Important Notice" on page 2 of the
-[OPLAI factsheet](https://optima.financial/api/chart-service/api/factsheets/OPLAI).
 
 ## How the claims are checked
 
