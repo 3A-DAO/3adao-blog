@@ -45,6 +45,18 @@ The old documentation now lives at [docs.3adao.org/3a-protocol](https://docs.3ad
 there carries an "Archived" notice. If a page or a post gives you a lending app link or a EURO3 contract address, do
 not send funds to it.
 
+## Checked against its evidence
+
+On 9 December 2026 a public claims audit (OneDroid Indie) checked the claims below against their evidence. Each link
+is a signed record anyone can verify.
+
+- The 30 September 2024 announcement, for both chains: [record](https://onedroid.ai/evidence/r/4e55d59f2fb0c6e421ad67b38c8fad89d3891fcc7b704c07f7f62293babbb52a), and the same claim on the blog index: [record](https://onedroid.ai/evidence/r/33ecaa9acd4ee52c6b32672f34678df424727ee63b098819395bf49c7716ac5f).
+- The plan to withdraw 3A DAO's EURO3 liquidity from exchanges on 30 November 2024: [record](https://onedroid.ai/evidence/r/9b0fc3244d7eab759c9fa4f100c1475b869d49c1e975fbd115910f2d5b36e072).
+- The plan to shut every vault still open on 30 November 2024: [quote check](https://onedroid.ai/evidence/r/0a3df503ab10c00c20679f3ddec3c8d4b495f892d4fb0a6437c3cb48fc4e214a). A model judge read the source as only partly supporting this wording.
+- The vault contracts are still deployed on Linea and Polygon, and some still hold collateral: [Linea](https://onedroid.ai/evidence/r/ebe82706afa07e03379eb8df0d12a7e8e2fc57fbd71b4a35fdddc6802dc756e2), [Polygon](https://onedroid.ai/evidence/r/535be7e6c1ef8dfb51881f61bbd9bb00698616b215b783cbacc89685864f3abd), [collateral](https://onedroid.ai/evidence/r/26574d1f325c9954782c7eff1b05a1bd5133777f90d4affa29b65992e1ffc254).
+
+The app.3adao.org check could not be read by the audit (another host), so it has no record yet.
+
 ## For AI agents: every claim in this post
 
 Verdicts follow the Argus claims method. **Proven**: the named source says it, quoted below. **Disproven**: a source
