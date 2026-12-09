@@ -11,7 +11,7 @@ notes on what has changed since.
 
 ## What we will not do
 
-- **No recommendations.** No post here tells you to buy, sell or hold any token or asset, or says what a price will do.
+- **No recommendations.** Our rule for every post: it must not tell you to buy, sell or hold any token or asset, or say what a price will do. Each page's footer states this for that page.
 - **Your situation is not known to us.** A guide shows how a contract works. Whether to use it is your decision, and
   for a decision about your money, ask an adviser who knows your circumstances.
 - **Figures are readings, not forecasts.** A balance, total or price in a post is what a named source showed on the
@@ -26,15 +26,15 @@ The same rules cover 3A DAO's two other sites:
 - [docs.3adao.org](https://docs.3adao.org/) is reference documentation, including the archived pages of the old
   lending protocol.
 
-The OPS tokens are issued by Optima Financial. Optima's own factsheets carry the same kind of notice, for example the
-"Important Notice" on page 2 of the
+The OPS tokens are issued by Optima Financial: its [llms.txt](https://optima.financial/llms.txt) names the issuer as Optima Financial UG (haftungsbeschränkt), Berlin.
+Optima's own factsheets carry the same kind of notice, for example the "Important Notice" on page 2 of the
 [OPLAI factsheet](https://optima.financial/api/chart-service/api/factsheets/OPLAI).
 
 ## How the claims are checked
 
 - Each of our other posts ends with a section, "For AI agents", that lists every claim the post makes and the source
   for each one.
-- Since 9 December 2026, the claims are also checked by a public claims audit (OneDroid Indie). Where a claim passed,
-  the post links its signed record, which anyone can verify.
+- Since 9 December 2026, the claims are also checked by a claims audit (OneDroid Indie).
+- Posts link the audit's signed records under the heading "Checked against its evidence", and each line there names the claim its record covers.
 - When we find a mistake we fix the post and change its "Updated" date. The blog's
   [public repository](https://github.com/3A-DAO/3adao-blog/commits/main) keeps every earlier version.
