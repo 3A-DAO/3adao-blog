@@ -1,6 +1,6 @@
 ---
 title: How to withdraw collateral from the old 3A lending vaults
-description: The vault contracts still run on Linea and Polygon, and you do not need the old lending app. Step by step, in a block explorer: find your vault, repay any EURO3 debt if you can get EURO3, then withdraw your collateral. An ERC-20 token comes out with removeCollateral. ETH or POL comes out with removeCollateralNative.
+description: The vault contracts still run on Linea and Polygon. If your vault carries no debt, or its debt is one you are able to pay off, you can take all your collateral back from a block explorer, using your own wallet, without the old lending app. Step by step, in a block explorer: find your vault, repay any EURO3 debt if you can get EURO3, then withdraw your collateral. An ERC-20 token comes out with removeCollateral. ETH or POL comes out with removeCollateralNative.
 date: 2026-11-17
 updated: 2026-12-09
 author: 3A DAO
@@ -131,4 +131,4 @@ Method: claims standard, evidence-score/1. First checked 17 November 2026, updat
    https://polygon.technology/blog/matic-to-pol-migration-is-now-live-everything-you-need-to-know.
 
 Corrected on 8 December 2026: this page said every step costs gas, and called Polygon's native token MATIC.
-Corrected on 9 December 2026: step 1 named a function the contract does not have, and this page did not say that a vault with debt limits how much you can withdraw.
+Corrected on 9 December 2026: step 1 named a function the contract does not have, and this page did not say that a vault with debt limits how much you can withdraw. Its summary line now carries that condition too.
