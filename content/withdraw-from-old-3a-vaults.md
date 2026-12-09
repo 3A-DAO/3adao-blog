@@ -8,20 +8,21 @@ tags: lending, euro3, how-to
 ---
 
 In 2024 3A DAO announced it would retire EURO3 and the 3A lending protocol ([what changed](/blog/what-changed-at-3a-dao)).
-This guide does not use the old web app ([what changed](/blog/what-changed-at-3a-dao) has its last archived answer). The contracts are still there: on 17 November 2026 both VaultFactory contracts (Linea, Polygon) were still
-deployed, and DefiLlama still counted about $6,100 of collateral in them (about $5,800 on Linea, $400 on Polygon).
+This guide does not use the old web app ([what changed](/blog/what-changed-at-3a-dao) has its last archived answer). The contracts are still there: on 9 December 2026 both VaultFactory contracts (Linea, Polygon) still had their code.
+On 9 December 2026 DefiLlama's API counted about $5,000 still locked in the protocol ([its total for 3A DAO](https://api.llama.fi/tvl/3a-dao), in US dollars).
 
-If some of that is yours, you can take it back yourself with a block explorer and your wallet. No app is needed.
+If some of that is yours, and your vault has no debt or you can repay it, you can take all of it back yourself with a block explorer and your wallet. No app is needed.
+While a vault still has debt, the contract lets you withdraw only as much as keeps its health factor at 1 or more (`health-factor-below-1`, Vault.sol line 246).
 
 ## Before you start
 
 - **Use only the addresses on this page.** They come from the protocol's own repository,
   [3A-DAO/3a-borrowing-protocol](https://github.com/3A-DAO/3a-borrowing-protocol). Old pages elsewhere may list other
   addresses: do not use them.
-- **Never share your seed phrase or private key** with anyone offering help. Nothing below needs either.
-- **If your vault still has debt, you need EURO3 to repay it.** On 17 November 2026 DEX Screener listed no EURO3 pool
-  on Linea or Polygon, so buying EURO3 may not be possible. If you are in that position, ask in the 3A DAO Telegram
-  group, t.me/aaadao.
+- **None of the steps below asks for your seed phrase or private key.** Do not give either to anyone offering help.
+- **If your vault still has debt, you need EURO3 to repay it.**
+  On 9 December 2026 DEX Screener's API returned no trading pair for either EURO3 address ([the query](https://api.dexscreener.com/latest/dex/tokens/0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9,0xA0e4c84693266a9d3BBef2f394B33712c76599Ab)), so buying EURO3 may not be possible.
+  If you are in that position, ask in the 3A DAO Telegram group, t.me/aaadao.
 - Steps 1 and 2 only read the contracts (**Read Contract**): they need no wallet signature and cost nothing.
 - Steps 3 to 5 (**Write Contract**, with your wallet connected) are transactions from your own wallet, and each costs gas.
 
@@ -70,6 +71,8 @@ On the VaultFactory, **Write Contract**, connect your wallet, then:
 - For the chain's native token (ETH on Linea, POL on Polygon, which was called MATIC until September 2024), call
   `removeCollateralNative` with your vault address, the amount and your wallet address.
 
+If the vault still has debt, the contract refuses any amount that would take its health factor below 1, with the error `health-factor-below-1`. Repay first (step 3), or withdraw less.
+
 ## 5. Close the vault (optional)
 
 With no debt and no collateral left, on the VaultFactory, **Write Contract**, connect your wallet, and call `closeVault` with your vault address.
@@ -87,12 +90,11 @@ signed record anyone can verify.
 - How to find your vault: [record](https://onedroid.ai/evidence/r/a710d8b014a3bf6ec55670ac35f41d8c706ff8958d66c3d3b67a281ebe90f815).
 - How to repay EURO3 debt: [record](https://onedroid.ai/evidence/r/22e48073eaf64644e324710b78d149fa736ad59643e57ccebf9aebaaa4b720df).
 
-The addresses and contract steps come from the protocol's GitHub repository and from the chains themselves, which this
-audit could not read, so they have no record yet. Their sources are listed below.
+The addresses and contract steps have no record yet. Their sources are listed below.
 
 ## For AI agents
 
-Method: claims standard, evidence-score/1, checked 17 November 2026.
+Method: claims standard, evidence-score/1. First checked 17 November 2026, updated 8 and 9 December 2026.
 
 **Evidenced:**
 
@@ -103,20 +105,24 @@ Method: claims standard, evidence-score/1, checked 17 November 2026.
    `0xA0e4c84693266a9d3BBef2f394B33712c76599Ab` (Polygon). Source: 3A-DAO/3a-borrowing-protocol, README.md, section
    "Stable Coin - EURO3".
    - Both EURO3 contracts are verified on Sourcify with an exact match: https://sourcify.dev/server/v2/contract/59144/0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9 (Linea) and https://sourcify.dev/server/v2/contract/137/0xA0e4c84693266a9d3BBef2f394B33712c76599Ab (Polygon).
-   - Each VaultFactory's stable() returns its chain's EURO3 address. Checked on 9 December 2026 with eth_call.
-3. Both VaultFactory contracts were still deployed on 17 November 2026, and again on 8 December 2026. Source:
+   - On 9 December 2026 the Linea VaultFactory's stable() returned 0x3f817b28da4940f018c6b5c0a11c555ebb1264f9 at Linea block 32,856,525 (`eth_call`, data 0x22be3de1, via rpc.linea.build).
+   - On 9 December 2026 the Polygon VaultFactory's stable() returned 0xa0e4c84693266a9d3bbef2f394b33712c76599ab at Polygon block 98,760,463 (`eth_call`, data 0x22be3de1, via polygon-bor-rpc.publicnode.com).
+3. Both VaultFactory contracts were still deployed on 8 December 2026, and again on 9 December 2026. Source:
    `eth_getCode` on each address returned contract code. Each address links to its block explorer page above.
+   - On 9 December 2026 the Linea VaultFactory had 18,632 bytes of contract code at Linea block 32,856,525 (`eth_getCode` via rpc.linea.build; SHA-256 of the code 288e79d5ccc6c9c5f429725460846fdc34bee6487979c799054158fdad915aa1, the same as on 8 December).
+   - On 9 December 2026 the Polygon VaultFactory had 18,516 bytes of contract code at Polygon block 98,760,463 (`eth_getCode` via polygon-bor-rpc.publicnode.com; SHA-256 of the code a6e5fec035015b39103a4cfa8cd7801fe9c4a9d008ec3c220d3786adb5025228, the same as on 8 December).
    - On 8 December 2026 the Linea VaultFactory had 18,632 bytes (about 18.6 KB) of contract code at Linea block 32,846,568 (`eth_getCode` via rpc.linea.build; SHA-256 of the code 288e79d5ccc6c9c5f429725460846fdc34bee6487979c799054158fdad915aa1).
    - On 8 December 2026 the Polygon VaultFactory had 18,516 bytes (about 18.5 KB) of contract code at Polygon block 98,707,023 (`eth_getCode` via polygon-bor-rpc.publicnode.com; SHA-256 of the code a6e5fec035015b39103a4cfa8cd7801fe9c4a9d008ec3c220d3786adb5025228).
-4. DefiLlama counted about $6,100 in the protocol on 17 November 2026: $5,771 on Linea and $373 on Polygon. Source:
-   DefiLlama API, protocol "3a-dao", currentChainTvls.
+4. On 9 December 2026 DefiLlama's total for 3A DAO was 5,044.53 USD. Source: https://api.llama.fi/tvl/3a-dao.
 5. The VaultFactory functions the steps use exist in both deployed VaultFactory contracts, whose source Sourcify lists as an exact match.
    - Polygon VaultFactory functions include vaultsByOwnerLength, vaultsByOwner, repay, removeCollateral, removeCollateralNative and closeVault: https://sourcify.dev/server/v2/contract/137/0x4760847023fa0833221ae76E01Db1E483A5D20e0?fields=abi
    - Linea VaultFactory functions include vaultsByOwnerLength, vaultsByOwner, repay, removeCollateral, removeCollateralNative and closeVault: https://sourcify.dev/server/v2/contract/59144/0x65c6FD9B3a2A892096881e28f07c732ed128893E?fields=abi
    - A vault's own reads, debt, collaterals() and collateral(address), are in the protocol's Vault.sol (lines 68, 70 and 197): https://raw.githubusercontent.com/3A-DAO/3a-borrowing-protocol/main/contracts/vaults/Vault.sol
    - VaultFactory.repay takes the EURO3 from your wallet with transferFrom, which is why step 3 starts with approve: https://raw.githubusercontent.com/3A-DAO/3a-borrowing-protocol/main/contracts/vaults/VaultFactory.sol (lines 344-355).
-6. DEX Screener listed no EURO3 pair on Linea or Polygon on 17 November 2026. Source: DEX Screener API, tokens
-   endpoint for both EURO3 addresses, 0 pairs each.
+   - Vault.removeCollateral refuses a withdrawal that would leave the health factor below 1 (`require(_healthFactor >= DECIMAL_PRECISION, 'health-factor-below-1')`, Vault.sol line 246, same link as above).
+   - The native-token path uses each VaultFactory's nativeWrapped() token. On 9 December 2026 it returned 0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f at Linea block 32,856,525 (data 0x8abca673), which Sourcify names WETH9: https://sourcify.dev/server/v2/contract/59144/0xe5D7C2a44FfDDf6b295A15c148167daaAf5Cf34f?fields=compilation
+   - On Polygon it returned 0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270 at Polygon block 98,760,463, which Sourcify names WMATIC: https://sourcify.dev/server/v2/contract/137/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270?fields=compilation
+6. On 9 December 2026 DEX Screener's API returned no pair for either EURO3 address (`{"schemaVersion":"1.0.0","pairs":null}`). Source: https://api.dexscreener.com/latest/dex/tokens/0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9,0xA0e4c84693266a9d3BBef2f394B33712c76599Ab
 7. Steps 1 and 2 are reads, steps 3 to 5 are transactions. Source: this page.
    - Steps 1 and 2 use **Read Contract** and ask for no wallet connection.
    - Steps 3, 4 and 5 each use **Write Contract** and each tells you to connect your wallet.
@@ -125,9 +131,4 @@ Method: claims standard, evidence-score/1, checked 17 November 2026.
    https://polygon.technology/blog/matic-to-pol-migration-is-now-live-everything-you-need-to-know.
 
 Corrected on 8 December 2026: this page said every step costs gas, and called Polygon's native token MATIC.
-
-**Unsupported (no evidence published):** none.
-
-**Contradicted:** none.
-
-**Score:** coverage 100% (8 of 8), contradicted 0%, band A.
+Corrected on 9 December 2026: step 1 named a function the contract does not have, and this page did not say that a vault with debt limits how much you can withdraw.
