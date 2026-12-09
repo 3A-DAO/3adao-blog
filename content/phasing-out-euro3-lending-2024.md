@@ -81,9 +81,8 @@ Method: claims standard, evidence-score/1, checked 8 December 2026.
 2. The vault contracts are still deployed. Source: `eth_getCode` returned contract code for the VaultFactory on Linea
    (`0x65c6FD9B3a2A892096881e28f07c732ed128893E`, via rpc.linea.build) and on Polygon
    (`0x4760847023fa0833221ae76E01Db1E483A5D20e0`, via polygon-bor-rpc.publicnode.com) on 8 December 2026.
-3. Some vaults still hold collateral. Source: DefiLlama API, https://api.llama.fi/protocol/3a-dao, currentChainTvls on
-   8 December 2026: Linea 4,436 USD, Polygon 291 USD.
-4. app.3adao.org answered HTTP 404 on 8 December 2026.
+3. Some vaults still hold collateral. Source: on 9 December 2026 DefiLlama's total for 3A DAO (https://api.llama.fi/tvl/3a-dao) was 5,044.53 USD.
+4. The Internet Archive's latest capture of app.3adao.org, on 28 December 2025, got a 404. Source: https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode
 5. https://redbelly-testnet.3adao.org/ did not answer (no connection) on 8 December 2026; https://dag-bridge.3adao.org/
    answered 308 and forwarded to https://bridge.constellationnetwork.io/ (200).
 
