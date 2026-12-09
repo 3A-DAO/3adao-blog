@@ -34,7 +34,7 @@ the [original on Medium](https://medium.com/@3aDAO/phasing-out-euro3-lending-f58
 
 - The Internet Archive's latest capture of the lending web app address app.3adao.org, made on 28 December 2025, got a 404 (not found) answer: see its [capture list](https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode).
 - The vault contracts were not removed. They are still deployed on Linea and Polygon.
-  On 9 December 2026 `eth_getCode` returned 18,632 bytes of code for the Linea VaultFactory at block 32,856,525 and 18,516 bytes for the Polygon VaultFactory at block 98,760,463 (the readings, with hashes, are in [the withdrawal guide](/blog/withdraw-from-old-3a-vaults)).
+  On 9 December 2026 `eth_getCode` returned 18,632 bytes of code for the Linea VaultFactory at block 32,856,525 and 18,516 bytes for the Polygon VaultFactory at block 98,760,463 (the readings, with hashes, are in [the withdrawal guide](/blog/withdraw-from-old-3a-vaults)). Request and response: [chain readings](/blog/withdraw-guide-chain-readings).
 - On 9 December 2026 DefiLlama's API counted about $5,000 still locked in the vaults: [its total for 3A DAO](https://api.llama.fi/tvl/3a-dao), in US dollars.
   If some of it is yours: [How to withdraw collateral from the old 3A lending vaults](/blog/withdraw-from-old-3a-vaults).
 
@@ -91,8 +91,8 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
    /3a-protocol listed in https://docs.3adao.org/llms.txt contain the word "Archived" (fetched 2026-11-05).
 
 10. **The vault contracts are still deployed on Linea and Polygon, and some still hold collateral.** Proven.
-    - On 2026-12-09 the Linea VaultFactory (`0x65c6FD9B3a2A892096881e28f07c732ed128893E`) had 18,632 bytes of code at Linea block 32,856,525 (`eth_getCode` via rpc.linea.build; SHA-256 288e79d5ccc6c9c5f429725460846fdc34bee6487979c799054158fdad915aa1).
-    - On 2026-12-09 the Polygon VaultFactory (`0x4760847023fa0833221ae76E01Db1E483A5D20e0`) had 18,516 bytes of code at Polygon block 98,760,463 (`eth_getCode` via polygon-bor-rpc.publicnode.com; SHA-256 a6e5fec035015b39103a4cfa8cd7801fe9c4a9d008ec3c220d3786adb5025228).
+    - On 2026-12-09 the Linea VaultFactory (`0x65c6FD9B3a2A892096881e28f07c732ed128893E`) had 18,632 bytes of code at Linea block 32,856,525 (`eth_getCode` via rpc.linea.build; SHA-256 288e79d5ccc6c9c5f429725460846fdc34bee6487979c799054158fdad915aa1). Request and response: [chain readings](/blog/withdraw-guide-chain-readings).
+    - On 2026-12-09 the Polygon VaultFactory (`0x4760847023fa0833221ae76E01Db1E483A5D20e0`) had 18,516 bytes of code at Polygon block 98,760,463 (`eth_getCode` via polygon.drpc.org; SHA-256 a6e5fec035015b39103a4cfa8cd7801fe9c4a9d008ec3c220d3786adb5025228). Request and response: [chain readings](/blog/withdraw-guide-chain-readings).
     - On 2026-12-09 DefiLlama's total for 3A DAO (https://api.llama.fi/tvl/3a-dao) was 5,044.53 USD.
 
 Not claimed, because no published record confirms it: that each step happened on its announced date. The
