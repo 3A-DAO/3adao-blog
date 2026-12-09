@@ -38,7 +38,10 @@ Every step below is done in a block explorer: [Lineascan](https://lineascan.buil
 
 1. In your wallet, switch to the network where your vault is: Linea or Polygon.
 2. Open the VaultFactory address above in that network's explorer.
-3. Under **Read Contract**, call `getVaultsByOwner` with your wallet address. It lists your vaults.
+3. Under **Read Contract**, call `vaultsByOwnerLength` with your wallet address. It returns how many vaults you have.
+4. Call `vaultsByOwner` with your wallet address and an index: 0 for your first vault, 1 for the second, and so on up to the count minus 1. Each call returns one vault address.
+
+An earlier version of this step named a function `getVaultsByOwner`, copied from the protocol's KEY_WORKFLOWS.md. The deployed VaultFactory has no function of that name (corrected 9 December 2026).
 
 ## 2. Check what is in it
 
@@ -99,14 +102,19 @@ Method: claims standard, evidence-score/1, checked 17 November 2026.
 2. The EURO3 token addresses are `0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9` (Linea) and
    `0xA0e4c84693266a9d3BBef2f394B33712c76599Ab` (Polygon). Source: 3A-DAO/3a-borrowing-protocol, README.md, section
    "Stable Coin - EURO3".
+   - Both EURO3 contracts are verified on Sourcify with an exact match: https://sourcify.dev/server/v2/contract/59144/0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9 (Linea) and https://sourcify.dev/server/v2/contract/137/0xA0e4c84693266a9d3BBef2f394B33712c76599Ab (Polygon).
+   - Each VaultFactory's stable() returns its chain's EURO3 address. Checked on 9 December 2026 with eth_call.
 3. Both VaultFactory contracts were still deployed on 17 November 2026, and again on 8 December 2026. Source:
    `eth_getCode` on each address returned contract code. Each address links to its block explorer page above.
    - On 8 December 2026 the Linea VaultFactory had 18,632 bytes (about 18.6 KB) of contract code at Linea block 32,846,568 (`eth_getCode` via rpc.linea.build; SHA-256 of the code 288e79d5ccc6c9c5f429725460846fdc34bee6487979c799054158fdad915aa1).
    - On 8 December 2026 the Polygon VaultFactory had 18,516 bytes (about 18.5 KB) of contract code at Polygon block 98,707,023 (`eth_getCode` via polygon-bor-rpc.publicnode.com; SHA-256 of the code a6e5fec035015b39103a4cfa8cd7801fe9c4a9d008ec3c220d3786adb5025228).
 4. DefiLlama counted about $6,100 in the protocol on 17 November 2026: $5,771 on Linea and $373 on Polygon. Source:
    DefiLlama API, protocol "3a-dao", currentChainTvls.
-5. The steps (getVaultsByOwner, debt, collaterals, collateral, approve, repay, removeCollateral,
-   removeCollateralNative, closeVault) are the protocol's own. Source: KEY_WORKFLOWS.md, "For Borrowers".
+5. The VaultFactory functions the steps use exist in both deployed VaultFactory contracts, whose source Sourcify lists as an exact match.
+   - Polygon VaultFactory functions include vaultsByOwnerLength, vaultsByOwner, repay, removeCollateral, removeCollateralNative and closeVault: https://sourcify.dev/server/v2/contract/137/0x4760847023fa0833221ae76E01Db1E483A5D20e0?fields=abi
+   - Linea VaultFactory functions include vaultsByOwnerLength, vaultsByOwner, repay, removeCollateral, removeCollateralNative and closeVault: https://sourcify.dev/server/v2/contract/59144/0x65c6FD9B3a2A892096881e28f07c732ed128893E?fields=abi
+   - A vault's own reads, debt, collaterals() and collateral(address), are in the protocol's Vault.sol (lines 68, 70 and 197): https://raw.githubusercontent.com/3A-DAO/3a-borrowing-protocol/main/contracts/vaults/Vault.sol
+   - VaultFactory.repay takes the EURO3 from your wallet with transferFrom, which is why step 3 starts with approve: https://raw.githubusercontent.com/3A-DAO/3a-borrowing-protocol/main/contracts/vaults/VaultFactory.sol (lines 344-355).
 6. DEX Screener listed no EURO3 pair on Linea or Polygon on 17 November 2026. Source: DEX Screener API, tokens
    endpoint for both EURO3 addresses, 0 pairs each.
 7. Steps 1 and 2 are reads, steps 3 to 5 are transactions. Source: this page.
