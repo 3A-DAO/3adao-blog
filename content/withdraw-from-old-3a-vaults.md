@@ -71,6 +71,11 @@ On the VaultFactory, **Write Contract**, connect your wallet, then:
 - For the chain's native token (ETH on Linea, POL on Polygon, which was called MATIC until September 2024), call
   `removeCollateralNative` with your vault address, the amount and your wallet address.
 
+On Polygon, `removeCollateralNative` pays out the POL with Solidity's `transfer`, which gives the receiving address
+only 2,300 gas. If the address you pass is a smart contract that needs more than that to accept POL, the payment
+fails and the whole call reverts. In that case call `removeCollateral` with the WMATIC address
+(`0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270`) instead, and you receive WMATIC rather than POL.
+
 If the vault still has debt, the contract refuses any amount that would take its health factor below 1, with the error `health-factor-below-1`. Repay first (step 3), or withdraw less.
 
 ## 5. Close the vault (optional)
@@ -124,6 +129,8 @@ Method: claims standard, evidence-score/1. First checked 17 November 2026, updat
    - The native-token path uses each VaultFactory's nativeWrapped() token. On 9 December 2026 it returned 0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f at Linea block 32,856,525 (data 0x8abca673), which Sourcify names WETH9: https://sourcify.dev/server/v2/contract/59144/0xe5D7C2a44FfDDf6b295A15c148167daaAf5Cf34f?fields=compilation Request and response: [chain readings](/blog/withdraw-guide-chain-readings).
    - On Polygon it returned 0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270 at Polygon block 98,760,463, which Sourcify names WMATIC: https://sourcify.dev/server/v2/contract/137/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270?fields=compilation Request and response: [chain readings](/blog/withdraw-guide-chain-readings).
    - removeCollateralNative and removeCollateral refuse a token the factory no longer supports (`collateral-not-supported`, VaultFactory.sol lines 223 and 279). On 9 December 2026 each factory's isCollateralSupported() still returned true for its wrapped native token: WETH9 at Linea block 32,856,525, WMATIC at Polygon block 98,760,463 (data 0xfa6bd2ee). Request and response: [chain readings](/blog/withdraw-guide-chain-readings), readings 7 and 8.
+   - The Polygon VaultFactory's deployed source pays out the native coin with `payable(_to).transfer(_amount)`: line 136 of contracts/VaultFactory.sol in Sourcify's record, https://sourcify.dev/server/v2/contract/137/0x4760847023fa0833221ae76E01Db1E483A5D20e0?fields=sources. The Linea record (line 226) and the repository's main branch (line 232) use `call{value: _amount}` there instead. Solidity's `transfer` forwards a fixed 2,300 gas and reverts on failure: https://docs.soliditylang.org/en/latest/units-and-global-variables.html#members-of-address-types
+   - Apart from formatting, the deployed VaultFactory's removeCollateral, repay, closeVault and isCollateralSupported, and Vault's removeCollateral and repay, match the repository's main branch on both chains (Sourcify `?fields=sources` records above, compared on 9 December 2026).
 6. On 9 December 2026 DEX Screener's API returned no pair for either EURO3 address (`{"schemaVersion":"1.0.0","pairs":null}`). Source: https://api.dexscreener.com/latest/dex/tokens/0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9,0xA0e4c84693266a9d3BBef2f394B33712c76599Ab
 7. Steps 1 and 2 are reads, steps 3 to 5 are transactions. Source: this page.
    - Steps 1 and 2 use **Read Contract** and ask for no wallet connection.
