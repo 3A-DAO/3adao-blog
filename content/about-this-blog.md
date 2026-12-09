@@ -21,12 +21,13 @@ notes on what has changed since.
 
 The same rules cover 3A DAO's two other sites:
 
-- [swap.3adao.org](https://swap.3adao.org/) is a tool for swapping OPS strategy tokens. It describes what each token
-  tracks and how a swap works, and the page itself states that none of its content is investment advice.
+- [swap.3adao.org](https://swap.3adao.org/) is a tool for swapping OPS strategy tokens. It describes what each token it
+  lists tracks, says that a trade on Arbitrum is a Uniswap v3 swap you sign with your own wallet, and states that none
+  of its content is investment advice.
 - [docs.3adao.org](https://docs.3adao.org/) is reference documentation, including the archived pages of the old
   lending protocol.
 
-The OPS tokens are issued by Optima Financial: its [llms.txt](https://optima.financial/llms.txt) names the issuer as Optima Financial UG (haftungsbeschränkt), Berlin.
+Optima Financial's [llms.txt](https://optima.financial/llms.txt) names the OPS tokens' issuer as Optima Financial UG (haftungsbeschränkt), Berlin.
 
 ## How the claims are checked
 
