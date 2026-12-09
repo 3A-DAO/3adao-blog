@@ -21,7 +21,8 @@ The announcement planned three stages:
 - From 1 October 2024, the plan said, vaults would no longer accept new collateral.
 - From 1 October 2024, the plan said, rewards from the A3A Stability Pool would end.
 - From 14 October 2024, the plan said, any vault could be redeemed against.
-- On 30 November 2024, the plan said, every vault still open would be shut. That part did not happen: see below.
+- On 30 November 2024, the plan said, every vault still open would be shut.
+  That part did not happen: on 9 December 2026 DefiLlama still counted about $5,000 locked in the vaults (see below).
 - On 30 November 2024, the plan said, 3A DAO would withdraw the EURO3 liquidity it controlled from exchanges.
 - On 30 November 2024, the plan said, the lending web app would be shut down.
 
@@ -31,16 +32,15 @@ the [original on Medium](https://medium.com/@3aDAO/phasing-out-euro3-lending-f58
 
 ## What you can check today
 
-- The lending web app at app.3adao.org is offline. The Internet Archive's latest capture of that address, made on
-  28 December 2025, got a 404 (not found) answer: see its
-  [capture list](https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode).
-- The vault contracts were not removed. They are still deployed on Linea and Polygon, and some still hold collateral.
+- The Internet Archive's latest capture of the lending web app address app.3adao.org, made on 28 December 2025, got a 404 (not found) answer: see its [capture list](https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode).
+- The vault contracts were not removed. They are still deployed on Linea and Polygon.
+- On 9 December 2026 DefiLlama's API counted about $5,000 still locked in the vaults: [its total for 3A DAO](https://api.llama.fi/tvl/3a-dao), in US dollars.
   If some of it is yours: [How to withdraw collateral from the old 3A lending vaults](/blog/withdraw-from-old-3a-vaults).
 
 ## If you find an old post or page
 
 Our earlier blog on Medium and the old protocol documentation describe the lending protocol as it was. They are kept
-as history: the lending app they point to is offline (see above).
+as history. For the lending app they point to, see its last archived answer above.
 
 The old documentation now lives at [docs.3adao.org/3a-protocol](https://docs.3adao.org/3a-protocol), and every page
 there carries an "Archived" notice. If a page or a post gives you a lending app link or a EURO3 contract address, do
@@ -80,7 +80,7 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
 6. **The plan for 30 November 2024: shut the vaults still open, withdraw 3A DAO's EURO3 liquidity from exchanges, shut
    the web app.** Proven. Announcement: "On November 30, 2024 / All remaining vaults will be closed / EURO3 liquidity
    controlled by 3A DAO will be pulled out of exchanges / 3A lending web app will be discontinued".
-7. **The lending web app at app.3adao.org is offline.** Proven. The Internet Archive's capture list for app.3adao.org
+7. **The Internet Archive's latest capture of app.3adao.org, on 28 December 2025, got a 404.** Proven. Its capture list
    (https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode) shows status 404 for
    its capture of 2025-12-28. It is the app address the archived quick-start page links to
    (https://docs.3adao.org/3a-protocol/welcome-to-3a/quick-start).
@@ -93,6 +93,7 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
     `eth_getCode` returned contract code for the VaultFactory on Linea (`0x65c6FD9B3a2A892096881e28f07c732ed128893E`)
     and on Polygon (`0x4760847023fa0833221ae76E01Db1E483A5D20e0`) on 2026-12-08, and DefiLlama
     (https://api.llama.fi/protocol/3a-dao, currentChainTvls) counted Linea 4,436 USD and Polygon 291 USD that day.
+    On 2026-12-09 DefiLlama's total for 3A DAO (https://api.llama.fi/tvl/3a-dao) was 5,044.53 USD.
 
 Not claimed, because no published record confirms it: that each step happened on its announced date. The
 announcement is a plan. The after-the-fact evidence above is claims 7 and 10, and claim 10 shows that the vaults were

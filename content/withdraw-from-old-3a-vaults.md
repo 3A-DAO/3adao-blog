@@ -1,6 +1,6 @@
 ---
 title: How to withdraw collateral from the old 3A lending vaults
-description: The 3A lending app is offline, but the vault contracts still run on Linea and Polygon. Step by step, in a block explorer: find your vault, repay any EURO3 debt if you can get EURO3, then withdraw it with removeCollateral (removeCollateralNative for ETH or POL).
+description: The vault contracts still run on Linea and Polygon, and you do not need the old lending app. Step by step, in a block explorer: find your vault, repay any EURO3 debt if you can get EURO3, then withdraw it with removeCollateral (removeCollateralNative for ETH or POL).
 date: 2026-11-17
 updated: 2026-12-09
 author: 3A DAO
@@ -8,7 +8,7 @@ tags: lending, euro3, how-to
 ---
 
 In 2024 3A DAO announced it would retire EURO3 and the 3A lending protocol ([what changed](/blog/what-changed-at-3a-dao)).
-The web app is offline ([what changed](/blog/what-changed-at-3a-dao) shows how to check), but the contracts are not: on 17 November 2026 both VaultFactory contracts (Linea, Polygon) were still
+This guide does not use the old web app ([what changed](/blog/what-changed-at-3a-dao) has its last archived answer). The contracts are still there: on 17 November 2026 both VaultFactory contracts (Linea, Polygon) were still
 deployed, and DefiLlama still counted about $6,100 of collateral in them (about $5,800 on Linea, $400 on Polygon).
 
 If some of that is yours, you can take it back yourself with a block explorer and your wallet. No app is needed.

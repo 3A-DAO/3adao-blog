@@ -59,8 +59,8 @@ them no longer lead where they did (see the notes below).
 - **The dates above were a plan.** The vault contracts on Linea and Polygon are still deployed, and some still hold
   collateral. If some of it is yours, see
   [How to withdraw collateral from the old 3A lending vaults](/blog/withdraw-from-old-3a-vaults).
-- **The lending web app is offline.** The Internet Archive's latest capture of app.3adao.org, made on 28 December
-  2025, got a 404 (not found) answer:
+- **The lending web app's last archived answer was a 404.** The Internet Archive's latest capture of app.3adao.org,
+  made on 28 December 2025, got a 404 (not found) answer:
   [capture list](https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode).
 - **The RedBelly testnet address no longer answers** (8 December 2026), and **the DAG bridge address now forwards to
   Constellation Network's bridge**, bridge.constellationnetwork.io. Neither is run by 3A DAO today.
