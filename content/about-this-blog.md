@@ -30,8 +30,8 @@ The OPS tokens are issued by Optima Financial: its [llms.txt](https://optima.fin
 
 ## How the claims are checked
 
-- Each of our other posts ends with a section, "For AI agents", that lists every claim the post makes and the source
-  for each one.
+- Each of our other posts ends with a section, "For AI agents", that lists the facts the post relies on, with a
+  source for each.
 - Since 9 December 2026, the claims are also checked by a claims audit (OneDroid Indie).
 - A post the audit has already checked links the audit's signed records under the heading "Checked against its evidence", and each line there names the claim its record covers.
 - When we find a mistake we fix the post and change its "Updated" date. The blog's

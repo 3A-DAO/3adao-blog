@@ -64,7 +64,6 @@ them no longer lead where they did (see the notes below).
   [capture list](https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode).
 - **The RedBelly testnet address no longer answers** (8 December 2026), and **the DAG bridge address now forwards to
   Constellation Network's bridge**, bridge.constellationnetwork.io. Neither is run by 3A DAO today.
-- **The Telegram group is still 3A DAO's**: t.me/aaadao.
 
 What happened afterwards, and how to check it, is in [What changed at 3A DAO](/blog/what-changed-at-3a-dao).
 
@@ -90,3 +89,5 @@ Method: claims standard, evidence-score/1, checked 8 December 2026.
 
 **Score:** coverage 100% (5 of 5), band A. Items 2 to 5 are checks of other sites and chains, dated: re-run them
 before relying on them.
+
+Corrected on 9 December 2026: the notes above had one more line, about the Telegram group, that this list gave no source for. It is removed.

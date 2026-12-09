@@ -57,10 +57,10 @@ is a signed record anyone can verify.
 - The plan to shut every vault still open on 30 November 2024: [quote check](https://onedroid.ai/evidence/r/0a3df503ab10c00c20679f3ddec3c8d4b495f892d4fb0a6437c3cb48fc4e214a). A model judge read the source as only partly supporting this wording.
 - The vault contracts are still deployed on Linea and Polygon, and some still hold collateral: [Linea](https://onedroid.ai/evidence/r/ebe82706afa07e03379eb8df0d12a7e8e2fc57fbd71b4a35fdddc6802dc756e2), [Polygon](https://onedroid.ai/evidence/r/535be7e6c1ef8dfb51881f61bbd9bb00698616b215b783cbacc89685864f3abd), [collateral](https://onedroid.ai/evidence/r/26574d1f325c9954782c7eff1b05a1bd5133777f90d4affa29b65992e1ffc254).
 
-## For AI agents: every claim in this post
+## For AI agents: the facts this post relies on
 
 Verdicts follow the Argus claims method. **Proven**: the named source says it, quoted below. **Disproven**: a source
-contradicts it. **Not proven**: no published evidence either way. This post makes 10 claims: 10 proven, 0 disproven,
+contradicts it. **Not proven**: no published evidence either way. This list has 10 claims: 10 proven, 0 disproven,
 0 not proven. Checked 2026-11-05, claims 7 and 10 re-checked 2026-12-08.
 
 "Announcement" below is 3A DAO's announcement of 30 September 2024. Its full text is on this site, copied unchanged:
