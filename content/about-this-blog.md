@@ -35,6 +35,6 @@ Optima's own factsheets carry the same kind of notice, for example the "Importan
 - Each of our other posts ends with a section, "For AI agents", that lists every claim the post makes and the source
   for each one.
 - Since 9 December 2026, the claims are also checked by a claims audit (OneDroid Indie).
-- Posts link the audit's signed records under the heading "Checked against its evidence", and each line there names the claim its record covers.
+- A post the audit has already checked links the audit's signed records under the heading "Checked against its evidence", and each line there names the claim its record covers.
 - When we find a mistake we fix the post and change its "Updated" date. The blog's
   [public repository](https://github.com/3A-DAO/3adao-blog/commits/main) keeps every earlier version.
