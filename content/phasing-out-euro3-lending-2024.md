@@ -2,6 +2,7 @@
 title: "Archive: Phasing out EURO3 lending (30 September 2024)"
 description: 3A DAO's announcement of 30 September 2024 that it would phase out the lending protocol and EURO3 on Linea and Polygon, republished unchanged, with notes on what is true today.
 date: 2026-12-08
+updated: 2026-12-09
 author: 3A DAO
 tags: announcement, euro3, lending, archive
 ---
@@ -58,7 +59,9 @@ them no longer lead where they did (see the notes below).
 - **The dates above were a plan.** The vault contracts on Linea and Polygon are still deployed, and some still hold
   collateral. If some of it is yours, see
   [How to withdraw collateral from the old 3A lending vaults](/blog/withdraw-from-old-3a-vaults).
-- **The lending web app is gone.** app.3adao.org answered "404 Not Found" when we checked on 8 December 2026.
+- **The lending web app is offline.** The Internet Archive's latest capture of app.3adao.org, made on 28 December
+  2025, got a 404 (not found) answer:
+  [capture list](https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode).
 - **The RedBelly testnet address no longer answers** (8 December 2026), and **the DAG bridge address now forwards to
   Constellation Network's bridge**, bridge.constellationnetwork.io. Neither is run by 3A DAO today.
 - **The Telegram group is still 3A DAO's**: t.me/aaadao.
