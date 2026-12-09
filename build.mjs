@@ -249,7 +249,7 @@ ${extraHead}<style>${CSS}</style>
 <main class="wrap">
 ${content}
 </main>
-<footer><div class="wrap"><p>This blog is markdown in a repository and a static build: one copy of every post, also served as markdown at <code>.md</code> to any agent. Index for machines: <a href="${BASE}/llms.txt">llms.txt</a>.</p><p><a href="${SWAP}">swap.3adao.org</a> · <a href="${DOCS}">docs.3adao.org</a> · <a href="${BASE}/feed.xml">Atom feed</a></p><p>Nothing on this blog is financial advice: see <a href="${BASE}/about-this-blog">our editorial and disclosure policy</a>.</p></div></footer>
+<footer><div class="wrap"><p>This blog is markdown in a repository and a static build: one copy of every post, also served as markdown at <code>.md</code> to any agent. Index for machines: <a href="${BASE}/llms.txt">llms.txt</a>.</p><p><a href="${SWAP}">swap.3adao.org</a> · <a href="${DOCS}">docs.3adao.org</a> · <a href="${BASE}/feed.xml">Atom feed</a></p><p>This page does not recommend buying, selling or holding any asset. Our <a href="${BASE}/about-this-blog">editorial and disclosure policy</a> explains what we publish.</p></div></footer>
 </body>
 </html>
 `;
