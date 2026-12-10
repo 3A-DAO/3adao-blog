@@ -2,7 +2,7 @@
 title: What changed at 3A DAO
 description: In 2024 3A DAO announced the phase-out of its lending protocol and the EURO3 stablecoin. What was announced, and what you can check today.
 date: 2026-11-05
-updated: 2026-12-09
+updated: 2026-12-10
 author: 3A DAO
 tags: announcement, euro3, lending
 ---
@@ -67,20 +67,23 @@ contradicts it. **Not proven**: no published evidence either way. This list has 
 https://3adao.org/blog/phasing-out-euro3-lending-2024 (original:
 https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
 
-1. **3A DAO ran a lending protocol and the EURO3 stablecoin on Polygon and Linea.** Proven. Announcement: "we decided
+1. **3A DAO ran a lending protocol and the EURO3 stablecoin on Polygon and Linea.** Proven. The announcement says "we decided
    to phase out EURO3 and the lending protocol on Linea and Polygon".
 2. **The phase-out was announced on 30 September 2024.** Proven. The announcement's publication time in 3A DAO's
    Medium feed (https://medium.com/feed/@3aDAO) is Mon, 30 Sep 2024 18:04:46 GMT.
-3. **The reason given was too little adoption and utilization.** Proven. Announcement: "the 3A lending protocol and the native EURO3
+3. **The reason given was too little adoption and utilization.** Proven. The announcement says "the 3A lending protocol and the native EURO3
    stablecoin haven't reached the desired levels of adoption and utilization".
 4. **The plan for 1 October 2024: no further borrowing, no further collateral, Stability Pool rewards ending.** Proven.
-   Announcement: "On October 1, 2024 / No new EURO3 loans will be possible / No new collateral assets will be accepted
-   / A3A Stability Pool rewards will stop".
-5. **The plan for 14 October 2024: redemptions possible against every vault.** Proven. Announcement: "On October 14, 2024 / All
-   vaults will be open for redemptions".
+   The announcement lists "No new EURO3 loans will be possible" under "On October 1, 2024".
+   The announcement lists "No new collateral assets will be accepted" under "On October 1, 2024".
+   The announcement lists "A3A Stability Pool rewards will stop" under "On October 1, 2024".
+5. **The plan for 14 October 2024: redemptions possible against every vault.** Proven.
+   The announcement lists "All vaults will be open for redemptions" under "On October 14, 2024".
 6. **The plan for 30 November 2024: shut the vaults still open, withdraw 3A DAO's EURO3 liquidity from exchanges, shut
-   the web app.** Proven. Announcement: "On November 30, 2024 / All remaining vaults will be closed / EURO3 liquidity
-   controlled by 3A DAO will be pulled out of exchanges / 3A lending web app will be discontinued".
+   the web app.** Proven.
+   The announcement lists "All remaining vaults will be closed" under "On November 30, 2024".
+   The announcement lists "EURO3 liquidity controlled by 3A DAO will be pulled out of exchanges" under "On November 30, 2024".
+   The announcement lists "3A lending web app will be discontinued" under "On November 30, 2024".
 7. **The Internet Archive's latest capture of app.3adao.org, on 28 December 2025, got a 404.** Proven. Its capture list
    (https://web.archive.org/cdx/search/cdx?url=app.3adao.org&from=202512&fl=timestamp,statuscode) shows status 404 for
    its capture of 2025-12-28. It is the app address the archived quick-start page links to
