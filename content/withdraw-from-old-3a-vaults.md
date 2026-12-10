@@ -88,21 +88,14 @@ repository.
 
 ## Checked against its evidence
 
-On 9 and 10 December 2026 a public claims audit (OneDroid Indie) checked these claims against their evidence. Each
-link is a signed record anyone can verify.
+On 9 December 2026 a public claims audit (OneDroid Indie) checked these claims against their evidence. Each link is a
+signed record anyone can verify.
 
-- The vault contracts still run on Linea and Polygon (checked with earlier wording, "the lending app is gone, but…"): [record](https://onedroid.ai/evidence/r/3116306c5fff34daba5f722111d5fee29f5480001a6d87d7fc2fb7c048c3d482), and the same claim on the blog index: [record](https://onedroid.ai/evidence/r/d6e3f0646247f14acf0238e3479403a091942601afa5dbbd0740930068b8ea0a), again on 10 December 2026 for [Linea](https://onedroid.ai/evidence/r/90e846344f29f3ebd3f2f3380c89b22cdbb2dd28e319823db0f8a92cda016c24) and [Polygon](https://onedroid.ai/evidence/r/7f003857346635afd714ad824e9726baa2e40c584a4ab535cd969b764a7d39e8).
+- The vault contracts still run on Linea and Polygon (checked with earlier wording, "the lending app is gone, but…"): [record](https://onedroid.ai/evidence/r/3116306c5fff34daba5f722111d5fee29f5480001a6d87d7fc2fb7c048c3d482), and the same claim on the blog index: [record](https://onedroid.ai/evidence/r/d6e3f0646247f14acf0238e3479403a091942601afa5dbbd0740930068b8ea0a).
 - How to find your vault: [record](https://onedroid.ai/evidence/r/a710d8b014a3bf6ec55670ac35f41d8c706ff8958d66c3d3b67a281ebe90f815).
 - How to repay EURO3 debt: [record](https://onedroid.ai/evidence/r/22e48073eaf64644e324710b78d149fa736ad59643e57ccebf9aebaaa4b720df).
-- removeCollateral sends an ERC-20 collateral token to an address you choose: [record](https://onedroid.ai/evidence/r/3491d9d4a4d0847647eed08263706387a845d75f45c7b543991dcf75684c1cb8).
-- removeCollateralNative unwraps the chain's wrapped native token: [record](https://onedroid.ai/evidence/r/d493b72dec4a7f3efa1e9cdf72e50b0cf946115d07d7e9ddb89a4f46d608733f), and sends the coin: [record](https://onedroid.ai/evidence/r/0b178f83d482b31a03d7c9a5892bf4c3443bb8a7bb34b107f4c45ee897f4c4e7).
-- A vault with debt can release collateral only down to a health factor of 1: [record](https://onedroid.ai/evidence/r/0ecc95beb4b83acf6d3359fcfdb83fbaad9fccaff5d702c422a592e6e3b5ee57).
-- On Polygon, calling removeCollateral with the WMATIC address pays out WMATIC instead of POL: [record](https://onedroid.ai/evidence/r/66611381c55434820fd60ea697e49e9bd2c6cc6268a6f496c97135f140208b9a).
-- The Linea VaultFactory's stable() returned the Linea EURO3 address: [record](https://onedroid.ai/evidence/r/12685da704bfb83c333ba0366de99d8f3c32a79fc04776596eb3e0b073d4c5f0).
-- The Linea VaultFactory's nativeWrapped() returned WETH9: [record](https://onedroid.ai/evidence/r/53a76b1e25f2ef777eef87f9b3199ed6ca6852a68f7255e6eeeae9116966b140).
-- On the [chain readings](/blog/withdraw-guide-chain-readings) page, each VaultFactory's stable() returns that chain's EURO3 address: [record](https://onedroid.ai/evidence/r/30cf5858dc8b564a686acc515e3892e0771a744804ba9bd91ef5fb7eb9eda44a).
 
-The other addresses and contract steps have no record yet. Their sources are listed below.
+The addresses and contract steps have no public record yet. Their sources are listed below.
 
 ## For AI agents
 
