@@ -2,6 +2,7 @@
 title: About this blog, and what it is not
 description: Our editorial and disclosure policy. What 3A DAO publishes here, what it never tells you to do with your money, and how each post's claims can be checked.
 date: 2026-12-09
+updated: 2026-12-10
 author: 3A DAO
 tags: policy
 ---
@@ -24,7 +25,7 @@ The same rules cover 3A DAO's two other sites:
 - [swap.3adao.org](https://swap.3adao.org/) is a tool for swapping OPS strategy tokens. swap.3adao.org describes what each
   token it lists tracks. swap.3adao.org says that a trade paid in USDC on Arbitrum is a Uniswap v3 swap you sign with
   your own wallet. swap.3adao.org says that buying with any other token goes through NEAR Intents.
-  swap.3adao.org says that selling works with USDC on Arbitrum only. swap.3adao.org states that none of its
+  swap.3adao.org says that with any token other than USDC on Arbitrum you can only buy. swap.3adao.org states that none of its
   content is investment advice. On 9 December 2026 the NEAR Intents route on swap.3adao.org was paused, as it has been
   since 14 November 2026; the swap site's [status endpoint](https://swap.3adao.org/api/connect?op=status) shows whether
   it is open now.
@@ -35,8 +36,10 @@ Optima Financial's [llms.txt](https://optima.financial/llms.txt) names the OPS t
 
 ## How the claims are checked
 
-- Each of our other posts ends with a section, "For AI agents", that lists the facts the post relies on, with a
-  source for each.
+- Each post listed in this blog's [llms.txt](/blog/llms.txt), other than this one, ends with a section, "For AI
+  agents", that lists the facts the post relies on, with a source for each.
 - Since 9 December 2026, the claims are also checked by a claims audit (OneDroid Indie).
-- A post the audit has already checked links the audit's signed records under the heading "Checked against its evidence", and each line there names the claim its record covers.
+- Two posts, [What changed at 3A DAO](/blog/what-changed-at-3a-dao) and [How to withdraw collateral from the old 3A
+  lending vaults](/blog/withdraw-from-old-3a-vaults), link the audit's signed records under the heading "Checked
+  against its evidence", and each line there names the claim its record covers.
 - When we find a mistake we fix the post and change its "Updated" date.
