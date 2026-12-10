@@ -17,7 +17,7 @@ The reason it gave: neither the protocol nor EURO3 had reached the level of adop
 
 The announcement planned three stages:
 
-- From 1 October 2024, the plan said, nobody could open a new EURO3 loan.
+- From 1 October 2024, the plan said, no new EURO3 loans would be possible.
 - From 1 October 2024, the plan said, vaults would no longer accept new collateral.
 - From 1 October 2024, the plan said, rewards from the A3A Stability Pool would end.
 - From 14 October 2024, the plan said, any vault could be redeemed against.
@@ -73,7 +73,7 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
    Medium feed (https://medium.com/feed/@3aDAO) is Mon, 30 Sep 2024 18:04:46 GMT.
 3. **The reason given was too little adoption and utilization.** Proven. The announcement says "the 3A lending protocol and the native EURO3
    stablecoin haven't reached the desired levels of adoption and utilization".
-4. **The plan for 1 October 2024: no further borrowing, no further collateral, Stability Pool rewards ending.** Proven.
+4. **The plan for 1 October 2024: no new EURO3 loans, no new collateral, Stability Pool rewards ending.** Proven.
    The announcement lists "No new EURO3 loans will be possible" under "On October 1, 2024".
    The announcement lists "No new collateral assets will be accepted" under "On October 1, 2024".
    The announcement lists "A3A Stability Pool rewards will stop" under "On October 1, 2024".
