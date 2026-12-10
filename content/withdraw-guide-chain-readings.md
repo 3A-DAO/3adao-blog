@@ -2,6 +2,7 @@
 title: "Chain readings behind the withdrawal guide (9 December 2026)"
 description: The exact JSON-RPC requests and responses behind the contract readings in How to withdraw collateral from the old 3A lending vaults, so anyone can read them and repeat them.
 date: 2026-12-09
+updated: 2026-12-10
 author: 3A DAO
 tags: evidence, lending, euro3
 ---
@@ -14,9 +15,16 @@ To repeat a reading, send the same request body to the same endpoint with any HT
 `curl -s -X POST -H "Content-Type: application/json" --data '<request body>' <endpoint>`. The block number is fixed in
 each request, so the answer does not change over time.
 
+The VaultFactory contracts called are `0x65c6FD9B3a2A892096881e28f07c732ed128893E` on Linea and
+`0x4760847023fa0833221ae76E01Db1E483A5D20e0` on Polygon. Those are the two addresses the protocol's
+[README](https://raw.githubusercontent.com/3A-DAO/3a-borrowing-protocol/main/README.md) lists under VaultFactory.sol, and
+Sourcify names the verified contract at each address VaultFactory
+([Linea](https://sourcify.dev/server/v2/contract/59144/0x65c6FD9B3a2A892096881e28f07c732ed128893E?fields=compilation),
+[Polygon](https://sourcify.dev/server/v2/contract/137/0x4760847023fa0833221ae76E01Db1E483A5D20e0?fields=compilation)).
+
 What the readings show:
 
-- Each VaultFactory's `stable()` returns that chain's EURO3 token address (readings 1 and 2).
+- Each VaultFactory's `stable()` returns that chain's EURO3 token address: `0x3F817b28Da4940F018C6b5c0A11C555ebB1264f9` on Linea, `0xA0e4c84693266a9d3BBef2f394B33712c76599Ab` on Polygon (readings 1 and 2).
 - Each VaultFactory's `nativeWrapped()` returns that chain's wrapped native token: WETH9 on Linea, WMATIC on Polygon (readings 3 and 4).
 - Both VaultFactory contracts still have their code (readings 5 and 6).
 - Each VaultFactory's `isCollateralSupported()` returns true for that chain's wrapped native token (readings 7 and 8; `isCollateralSupported` is selector 0xfa6bd2ee, and a result ending in 1 means true).
@@ -154,7 +162,7 @@ Response body:
 
 ## For AI agents
 
-Method: claims standard, evidence-score/1. Checked 9 December 2026.
+Method: claims standard, evidence-score/1. Checked 9 December 2026, fact 5 added 10 December 2026.
 
 **Evidenced:**
 
@@ -170,5 +178,11 @@ Method: claims standard, evidence-score/1. Checked 9 December 2026.
 4. Readings 7 and 8: `isCollateralSupported()` gave back true for WETH9 on the Linea VaultFactory and for WMATIC on
    the Polygon one. Source: the responses under headings 7 and 8. The check it reports is in
    https://raw.githubusercontent.com/3A-DAO/3a-borrowing-protocol/main/contracts/vaults/VaultFactory.sol (lines 223 and 279).
+5. The addresses called are the VaultFactory contracts: the protocol's README lists 0x65c6FD9B3a2A892096881e28f07c732ed128893E
+   (Linea) and 0x4760847023fa0833221ae76E01Db1E483A5D20e0 (Polygon) under VaultFactory.sol, and Sourcify's verified record
+   for each names the contract VaultFactory. Sources:
+   https://raw.githubusercontent.com/3A-DAO/3a-borrowing-protocol/main/README.md,
+   https://sourcify.dev/server/v2/contract/59144/0x65c6FD9B3a2A892096881e28f07c732ed128893E?fields=compilation and
+   https://sourcify.dev/server/v2/contract/137/0x4760847023fa0833221ae76E01Db1E483A5D20e0?fields=compilation.
 
 **Contradicted:** none. **No evidence published:** none.
