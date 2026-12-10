@@ -23,7 +23,8 @@ The same rules cover 3A DAO's two other sites:
 
 - [swap.3adao.org](https://swap.3adao.org/) is a tool for swapping OPS strategy tokens. swap.3adao.org describes what each
   token it lists tracks. swap.3adao.org says that a trade paid in USDC on Arbitrum is a Uniswap v3 swap you sign with
-  your own wallet. swap.3adao.org says that other tokens go through NEAR Intents. swap.3adao.org states that none of its
+  your own wallet. swap.3adao.org says that buying with any other token goes through NEAR Intents.
+  swap.3adao.org says that selling works with USDC on Arbitrum only. swap.3adao.org states that none of its
   content is investment advice. On 9 December 2026 the NEAR Intents route on swap.3adao.org was paused, as it has been
   since 14 November 2026; the swap site's [status endpoint](https://swap.3adao.org/api/connect?op=status) shows whether
   it is open now.
