@@ -19,7 +19,7 @@ What the readings show:
 - Each VaultFactory's `stable()` returns that chain's EURO3 token address (readings 1 and 2).
 - Each VaultFactory's `nativeWrapped()` returns that chain's wrapped native token: WETH9 on Linea, WMATIC on Polygon (readings 3 and 4).
 - Both VaultFactory contracts still have their code (readings 5 and 6).
-- Each VaultFactory still supports its wrapped native token as collateral, so it does not refuse a withdrawal of it as unsupported (readings 7 and 8; `isCollateralSupported` is selector 0xfa6bd2ee, and a result ending in 1 means true).
+- Each VaultFactory's `isCollateralSupported()` returns true for that chain's wrapped native token (readings 7 and 8; `isCollateralSupported` is selector 0xfa6bd2ee, and a result ending in 1 means true).
 
 Recorded 2026-12-09 20:30 UTC.
 
