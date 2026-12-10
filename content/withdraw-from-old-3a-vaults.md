@@ -69,7 +69,7 @@ On the VaultFactory, **Write Contract**, connect your wallet, then:
 - For an ERC-20 token, call `removeCollateral` with your vault address, the collateral token address, the amount and
   your wallet address.
 - For the chain's native token, call `removeCollateralNative` with your vault address, the amount and your wallet
-  address. On Linea the native token is ETH. On Polygon the native token is POL. POL replaced MATIC.
+  address. Gas on Linea is paid in ETH. On Polygon the native token is POL. POL replaced MATIC.
 
 On Polygon, `removeCollateralNative` pays out the POL with Solidity's `transfer`, which gives the receiving address
 only 2,300 gas. If the address you pass is a smart contract that needs more than 2,300 gas to accept POL, the payment
