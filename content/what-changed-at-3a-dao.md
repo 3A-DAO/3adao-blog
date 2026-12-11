@@ -17,7 +17,7 @@ The reason it gave: neither the protocol nor EURO3 had reached the level of adop
 
 The announcement planned three stages:
 
-- On 1 October 2024, the plan said, no new EURO3 loans would be possible.
+- On 1 October 2024, the plan said, new EURO3 loans would no longer be possible.
 - On 1 October 2024, the plan said, no new collateral assets would be accepted.
 - From 1 October 2024, the plan said, rewards from the A3A Stability Pool would end.
 - From 14 October 2024, the plan said, any vault could be redeemed against.
