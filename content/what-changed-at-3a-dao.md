@@ -2,7 +2,7 @@
 title: What changed at 3A DAO
 description: In 2024 3A DAO announced the phase-out of its lending protocol and the EURO3 stablecoin. What was announced, and what you can check today.
 date: 2026-11-05
-updated: 2026-12-10
+updated: 2026-12-11
 author: 3A DAO
 tags: announcement, euro3, lending
 ---
@@ -17,8 +17,8 @@ The reason it gave: neither the protocol nor EURO3 had reached the level of adop
 
 The announcement planned three stages:
 
-- From 1 October 2024, the plan said, no new EURO3 loans would be possible.
-- From 1 October 2024, the plan said, vaults would no longer accept new collateral.
+- On 1 October 2024, the plan said, no new EURO3 loans would be possible.
+- On 1 October 2024, the plan said, no new collateral assets would be accepted.
 - From 1 October 2024, the plan said, rewards from the A3A Stability Pool would end.
 - From 14 October 2024, the plan said, any vault could be redeemed against.
 - On 30 November 2024, the plan said, every vault still open would be shut.
@@ -73,7 +73,7 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
    Medium feed (https://medium.com/feed/@3aDAO) is Mon, 30 Sep 2024 18:04:46 GMT.
 3. **The reason given was too little adoption and utilization.** Proven. The announcement says "the 3A lending protocol and the native EURO3
    stablecoin haven't reached the desired levels of adoption and utilization".
-4. **The plan for 1 October 2024: no new EURO3 loans, no new collateral, Stability Pool rewards ending.** Proven.
+4. **The plan for 1 October 2024: no new EURO3 loans, no new collateral assets, Stability Pool rewards ending.** Proven.
    The announcement lists "No new EURO3 loans will be possible" under "On October 1, 2024".
    The announcement lists "No new collateral assets will be accepted" under "On October 1, 2024".
    The announcement lists "A3A Stability Pool rewards will stop" under "On October 1, 2024".
@@ -101,3 +101,6 @@ https://medium.com/@3aDAO/phasing-out-euro3-lending-f5869a3498a8).
 Not claimed, because no published record confirms it: that each step happened on its announced date. The
 announcement is a plan. The after-the-fact evidence above is claims 7 and 10, and claim 10 shows that the vaults were
 not all closed.
+
+Corrected on 11 December 2026: the second 1 October 2024 item said vaults would no longer accept new collateral. The
+announcement says "No new collateral assets will be accepted", so the item now says that.
