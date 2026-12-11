@@ -2,7 +2,7 @@
 title: About this blog, and what it is not
 description: Our editorial and disclosure policy. What 3A DAO publishes here, what it never tells you to do with your money, and how each post's claims can be checked.
 date: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-11
 author: 3A DAO
 tags: policy
 ---
@@ -22,8 +22,8 @@ notes on what has changed since.
 
 The same rules cover 3A DAO's two other sites:
 
-- [swap.3adao.org](https://swap.3adao.org/) is a tool for swapping OPS strategy tokens. swap.3adao.org describes what each
-  token it lists tracks. swap.3adao.org says that a trade paid in USDC on Arbitrum is a Uniswap v3 swap you sign with
+- [swap.3adao.org](https://swap.3adao.org/) is a tool for swapping OPS strategy tokens. swap.3adao.org says that each OPS
+  token tracks a trading strategy. swap.3adao.org says that a trade paid in USDC on Arbitrum is a Uniswap v3 swap you sign with
   your own wallet. swap.3adao.org says that buying with any other token goes through NEAR Intents.
   swap.3adao.org says that with any EVM-chain token other than USDC on Arbitrum you can only buy and only while its NEAR
   Intents route is switched on. swap.3adao.org states that none of its
