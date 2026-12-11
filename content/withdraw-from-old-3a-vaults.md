@@ -88,14 +88,17 @@ repository.
 
 ## Checked against its evidence
 
-On 9 December 2026 a public claims audit (OneDroid Indie) checked these claims against their evidence. Each link is a
-signed record anyone can verify.
+From 9 to 11 December 2026 a public claims audit (OneDroid Indie) checked these claims against their evidence. Each
+link is a signed record anyone can verify.
 
 - The vault contracts still run on Linea and Polygon (checked with earlier wording, "the lending app is gone, but…"): [record](https://onedroid.ai/evidence/r/3116306c5fff34daba5f722111d5fee29f5480001a6d87d7fc2fb7c048c3d482), and the same claim on the blog index: [record](https://onedroid.ai/evidence/r/d6e3f0646247f14acf0238e3479403a091942601afa5dbbd0740930068b8ea0a).
 - How to find your vault: [record](https://onedroid.ai/evidence/r/a710d8b014a3bf6ec55670ac35f41d8c706ff8958d66c3d3b67a281ebe90f815).
 - How to repay EURO3 debt: [record](https://onedroid.ai/evidence/r/22e48073eaf64644e324710b78d149fa736ad59643e57ccebf9aebaaa4b720df).
+- While a vault still has debt, the contract lets you withdraw only as much as keeps its health factor at 1 or more: [record](https://onedroid.ai/evidence/r/5ee528ed0938e17069e3a72a63569a51bdf28245affd8b7f57fb81d1be742c61).
+- The VaultFactory addresses on Linea and Polygon: [record](https://onedroid.ai/evidence/r/1f82c06bb16d69bee1686459cfab0c25aee1d0f9c31b863050d50ed82719206f).
+- The EURO3 token addresses on Linea and Polygon: [record](https://onedroid.ai/evidence/r/65ed7e3d0d0cd690cd3dc396224de78683774d2dc819b44df4a7b4a500baef80).
 
-The addresses and contract steps have no public record yet. Their sources are listed below.
+The withdrawal calls in step 4 have no public record yet. Their sources are listed below.
 
 ## For AI agents
 
